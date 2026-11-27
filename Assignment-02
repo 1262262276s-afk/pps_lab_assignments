@@ -1,1 +1,52 @@
 
+# PPS Lab Assignment 02
+
+## Problem Statement
+Write an algorithm and draw a flowchart to find the largest among three numbers.
+
+## Objective
+1. To understand the importance of flowcharts.
+2. To learn flowchart symbols and arrows.
+3. To understand how to check multiple conditions.
+
+## Algorithm
+1. Start.
+2. Input three numbers A, B and C.
+3. Check whether A >= B and A >= C.
+4. If true, print A as the largest.
+5. Otherwise, check whether B >= A and B >= C.
+6. If true, print B as the largest.
+7. Otherwise, print C as the largest.
+8. Stop.
+
+## Flowchart
+
+Start  
+↓  
+Input A, B, C  
+↓  
+Is A >= B and A >= C?
+- Yes → Print A as largest
+- No → Is B >= A and B >= C?
+  - Yes → Print B as largest
+  - No → Print C as largest
+↓  
+Stop
+
+## Conclusion
+Thus, we have learned to write an algorithm and represent it using a flowchart.
+
+## FAQs
+
+**1. Describe various symbols and their use in a flowchart.**
+
+- Oval: Start and Stop.
+- Parallelogram: Input and Output.
+- Rectangle: Processing.
+- Diamond: Decision.
+- Arrow: Flow direction.
+
+**2. State the condition to check whether a number is even or odd.**
+
+If `number % 2 == 0`, the number is even; otherwise, it is odd.
+
