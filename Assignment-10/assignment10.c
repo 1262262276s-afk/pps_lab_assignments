@@ -1,1 +1,52 @@
 
+#include <stdio.h>
+
+int main() {
+    int year, days, startDay, i, month, date;
+    int monthDays[] = {31, 28, 31, 30, 31, 30,
+                       31, 31, 30, 31, 30, 31};
+
+    char *months[] = {"January", "February", "March",
+                      "April", "May", "June", "July",
+                      "August", "September", "October",
+                      "November", "December"};
+
+    printf("Enter year: ");
+    scanf("%d", &year);
+
+    if (year < 1) {
+        printf("Invalid year.\n");
+        return 0;
+    }
+
+    if ((year % 400 == 0) ||
+        (year % 4 == 0 && year % 100 != 0))
+        monthDays[1] = 29;
+
+    days = (year - 1) * 365 + (year - 1) / 4
+           - (year - 1) / 100 + (year - 1) / 400;
+
+    startDay = (days + 1) % 7;
+
+    for (month = 0; month < 12; month++) {
+        printf("\n\n      %s %d\n", months[month], year);
+        printf("Sun Mon Tue Wed Thu Fri Sat\n");
+
+        for (i = 0; i < startDay; i++)
+            printf("    ");
+
+        for (date = 1; date <= monthDays[month]; date++) {
+            printf("%3d ", date);
+            startDay++;
+
+            if (startDay == 7) {
+                printf("\n");
+                startDay = 0;
+            }
+        }
+    }
+
+    printf("\n");
+    return 0;
+}
+
