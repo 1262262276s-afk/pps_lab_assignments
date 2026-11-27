@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 
 int fact_nr(int n) {
